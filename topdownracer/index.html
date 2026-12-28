@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>WebGL Top-Down Racing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui">
+        <div class="controls">
+            <button id="btn-oval">Трек 1: Овал</button>
+            <button id="btn-s">Трек 2: S-образный</button>
+        </div>
+        <div class="stats">
+            <div>Время: <span id="timer">0.00</span> сек</div>
+            <div>Чекпоинты: <span id="checkpoints">0 / 2</span></div>
+            <div id="status">Нажми W / ↑ для старта</div>
+        </div>
+    </div>
+
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+    <!-- Подключаем основной скрипт как модуль -->
+    <script type="module" src="js/game.js"></script>
+</body>
+</html>
